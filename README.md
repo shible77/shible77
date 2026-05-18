@@ -1,5 +1,5 @@
 # 💫 About Me:
-Hi, I’m Salauddin Shible 👋<br>Backend-focused software engineer building scalable, secure, and production-ready systems.<br><br>I work mainly with Node.js + TypeScript, Express, Nest, MySQL, PostgreSQL, Firebase,  and Drizzle ORM, designing clean APIs with JWT authentication, RBAC, caching, and rate-limiting. I enjoy solving real-world backend problems like race conditions, performance bottlenecks, and horizontal scalability, and I’ve built real-time systems using Socket.IO.<br><br>I value clean architecture, predictable systems, and code that scales without becoming fragile.
+Hi, I’m Salauddin Shible 👋<br> full-stack software engineer building scalable, secure, and production-ready systems.<br><br>I work mainly with Node.js + TypeScript, Express, Nest, MySQL, PostgreSQL, Firebase,  and Drizzle ORM, designing clean APIs with JWT authentication, RBAC, caching, and rate-limiting. I enjoy solving real-world backend problems like race conditions, performance bottlenecks, and horizontal scalability, and I’ve built real-time systems using Socket.IO.<br><br>I value clean architecture, predictable systems, and code that scales without becoming fragile.
 
 
 ## 🌐 Socials:
